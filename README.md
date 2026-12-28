@@ -1,13 +1,5 @@
 <img src="Docs/Icon.png" width="92" alt="ProfileDeck icon">
 
-# ProfileDeck
-
-[Русская инструкция](README.ru.md) · [Build and release](Docs/Release.md)
-
-Run a personal and a work ChatGPT side by side on a Mac. Add more profiles when you need them. Pick a different Dock icon for each extra profile and move between windows from the menu bar or with a shortcut.
-
-![ProfileDeck showing a sample Work profile](Docs/Preview.png)
-
 ## ProfileDeck — Multiple ChatGPT Accounts for macOS
 
 Manage your personal, work, and other ChatGPT accounts from one beautifully designed macOS menu bar app.
@@ -31,6 +23,12 @@ Requirements: macOS 14+ and a compatible official ChatGPT desktop application.
 ProfileDeck is an independent project and is not affiliated with OpenAI.
 Topics для GitHub
 chatgpt macos multi-account profile-manager menu-bar swift swiftui productivity chatgpt-desktop account-switcher
+
+[Русская инструкция](README.ru.md) · [Build and release](Docs/Release.md)
+
+Run a personal and a work ChatGPT side by side on a Mac. Add more profiles when you need them. Pick a different Dock icon for each extra profile and move between windows from the menu bar or with a shortcut.
+
+![ProfileDeck showing a sample Work profile](Docs/Preview.png)
 
 ## Get started
 
