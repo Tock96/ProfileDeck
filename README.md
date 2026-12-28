@@ -24,11 +24,9 @@ ProfileDeck is an independent project and is not affiliated with OpenAI.
 Topics для GitHub
 chatgpt macos multi-account profile-manager menu-bar swift swiftui productivity chatgpt-desktop account-switcher
 
-[Русская инструкция](README.ru.md) · [Build and release](Docs/Release.md)
-
-Run a personal and a work ChatGPT side by side on a Mac. Add more profiles when you need them. Pick a different Dock icon for each extra profile and move between windows from the menu bar or with a shortcut.
-
 ![ProfileDeck showing a sample Work profile](Docs/Preview.png)
+
+[Русская инструкция](README.ru.md) · [Build and release](Docs/Release.md)
 
 ## Get started
 
