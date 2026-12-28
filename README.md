@@ -8,7 +8,7 @@ Run a personal and a work ChatGPT side by side on a Mac. Add more profiles when 
 
 ![ProfileDeck showing a sample Work profile](Docs/Preview.png)
 
-##ProfileDeck — Multiple ChatGPT Accounts for macOS
+## ProfileDeck — Multiple ChatGPT Accounts for macOS
 
 Manage your personal, work, and other ChatGPT accounts from one beautifully designed macOS menu bar app.
 
